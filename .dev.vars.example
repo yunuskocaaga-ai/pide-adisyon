@@ -1,0 +1,5 @@
+# Copy to .dev.vars for `npm run cf:dev` (wrangler pages dev) local testing.
+# .dev.vars is read automatically by wrangler and should never be committed.
+
+INITIAL_LOGIN_PIN=1234
+SESSION_SECRET=change-me-to-a-long-random-string

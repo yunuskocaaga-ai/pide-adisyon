@@ -1,0 +1,32 @@
+{
+  "name": "pide-adisyon",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "lint": "next lint",
+    "cf:dev": "npm run build && npx wrangler pages dev out",
+    "cf:deploy": "npm run build && npx wrangler pages deploy out",
+    "db:migrate:local": "npx wrangler d1 execute pide-adisyon-db --local --file=./migrations/0001_init.sql",
+    "db:migrate:remote": "npx wrangler d1 execute pide-adisyon-db --remote --file=./migrations/0001_init.sql"
+  },
+  "dependencies": {
+    "lucide-react": "^1.23.0",
+    "next": "^15.3.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9",
+    "eslint-config-next": "^15.3.3",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.14",
+    "typescript": "^5"
+  }
+}
